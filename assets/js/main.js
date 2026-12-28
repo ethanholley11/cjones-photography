@@ -71,7 +71,7 @@
       "</div>",
       '<div class="lightbox__stage">',
       '  <button type="button" class="lightbox__btn lightbox__nav lightbox__nav--prev" data-lb-prev aria-label="Previous photograph">&#8592;</button>',
-      '  <img class="lightbox__img" src="" alt="" />',
+      '  <img class="lightbox__img" alt="" />',
       '  <button type="button" class="lightbox__btn lightbox__nav lightbox__nav--next" data-lb-next aria-label="Next photograph">&#8594;</button>',
       "</div>",
       '<div class="lightbox__caption"></div>',

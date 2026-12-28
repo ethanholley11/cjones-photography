@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ethanholley11.github.io/cjones-photography/sitemap.xml

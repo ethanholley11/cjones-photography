@@ -1,0 +1,11 @@
+# Pages CMS configuration (https://pagescms.org/)
+# Connect this repository to Pages CMS for a free visual editor to upload photos
+# and manage media without touching code.
+media:
+  input: assets/img
+  output: assets/img
+content:
+  - name: pages
+    label: Website Pages
+    type: file
+    path: README.md
